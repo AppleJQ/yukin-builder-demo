@@ -1,0 +1,22 @@
+{
+    "name": "@yukin-vbuilder/eslint",
+    "version": "1.0.0",
+    "type": "module",
+    "main": "index.js",
+    "module": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "Heyi",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "@eslint/js": "9.7.0",
+        "globals": "15.8.0",
+        "eslint-plugin-vue": "9.27.0",
+        "vue-eslint-parser": "9.4.3",
+        "eslint-plugin-simple-import-sort": "12.1.1",
+        "@typescript-eslint/parser": "7.16.1"
+    }
+}
