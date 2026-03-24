@@ -1,6 +1,6 @@
 # yukin-builder-demo
 
-一个基于 Vue 3 + TypeScript 的无代码/低代码平台构建器项目。
+一个基于 Vue 3 + TypeScript 的无代码/低代码平台构建器项目（实践）。
 
 ## 项目概述
 
